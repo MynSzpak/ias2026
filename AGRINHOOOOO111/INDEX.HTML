@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* --- IDENTIFICAÇÃO DO ALUNO --- */
+        /* Aluno: Seu Nome Completo */
+        /* Escola: Nome da sua Escola */
+        /* Turma: Sua Turma / Ano */
+
+        :root {
+            --verde-principal: #1b4d3e;
+            --verde-destaque: #2e7d32;
+            --terra: #8d6e63;
+            --fundo: #f4f7f4;
+            --texto: #2c3e50;
+            --branco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--fundo);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--verde-principal) 0%, #0d2b22 100%);
+            color: var(--branco);
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .titulo-secao {
+            text-align: center;
+            color: var(--verde-principal);
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        /* --- CARDS COM VEJA MAIS --- */
+        .grid-frases {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card-frase {
+            background-color: var(--branco);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            border-top: 5px solid var(--verde-destaque);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-frase h3 {
+            color: var(--verde-principal);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .frase-principal {
+            font-style: italic;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        /* Texto oculto que vai expandir */
+        .conteudo-oculto {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, margin-top 0.4s ease;
+            color: var(--texto);
+            font-size: 0.95rem;
+        }
+
+        /* Botão estilizado */
+        .btn-veja-mais {
+            background-color: var(--verde-principal);
+            color: var(--branco);
+            border: none;
+            padding: 10px 18px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+            align-self: flex-start;
+            transition: background 0.2s;
+        }
+
+        .btn-veja-mais:hover {
+            background-color: var(--verde-destaque);
+        }
+
+        footer {
+            background-color: #0d2b22;
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Concurso Agrinho 2026</h1>
+        <p>"Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="titulo-secao">Ideias para Transformar o Amanhã</h2>
+
+        <div class="grid-frases">
+            
+            <!-- CARD 1 -->
+            <div class="card-frase">
+                <div>
+                    <h3>Tecnologia no Campo</h3>
+                    <p class="frase-principal">"Inovar na produção é colher a sustentabilidade do futuro."</p>
+                    <div class="conteudo-oculto">
+                        O uso de drones, sensores conectados e tratores guiados por GPS permite mapear cada centímetro da lavoura. Isso reduz o consumo de combustível e evita o desperdício de insumos, fortalecendo a economia do produtor e protegendo o ecossistema.
+                    </div>
+                </div>
+                <button class="btn-veja-mais" onclick="toggleConteudo(this)">Veja Mais</button>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card-frase">
+                <div>
+                    <h3>Preservação da Água</h3>
+                    <p class="frase-principal">"Cada gota economizada na lavoura garante rios cheios amanhã."</p>
+                    <div class="conteudo-oculto">
+                        Sistemas inteligentes como a irrigação por gotejamento liberam a quantidade exata de água diretamente na raiz das plantas. Associado à captação de água da chuva, o agro forte mantém sua produtividade sem esgotar os mananciais hídricos locais.
+                    </div>
+                </div>
+                <button class="btn-veja-mais" onclick="toggleConteudo(this)">Veja Mais</button>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card-frase">
+                <div>
+                    <h3>Solo Saudável</h3>
+                    <p class="frase-principal">"Proteger a terra hoje é alimentar as próximas gerações."</p>
+                    <div class="conteudo-oculto">
+                        Práticas como a rotação de culturas e o plantio direto criam uma barreira natural contra a erosão e conservam os nutrientes orgânicos da terra. O resultado é um solo fértil por muito mais tempo, reduzindo o uso de químicos industriais.
+                    </div>
+                </div>
+                <button class="btn-veja-mais" onclick="toggleConteudo(this)">Veja Mais</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Projeto Desenvolvido para a Categoria Programação e Robótica — Agrinho 2026.</p>
+    </footer>
+
+    <!-- JAVASCRIPT SEGURO E INDEPENDENTE -->
+    <script>
+        function toggleConteudo(botao) {
+            // Encontra o elemento de texto oculto que está no mesmo card do botão clicado
+            const card = botao.closest('.card-frase');
+            const conteudo = card.querySelector('.conteudo-oculto');
+            
+            // Verifica se o texto já está aberto
+            if (conteudo.style.maxHeight && conteudo.style.maxHeight !== '0px') {
+                // Se estiver aberto, fecha
+                conteudo.style.maxHeight = '0px';
+                conteudo.style.marginTop = '0px';
+                botao.innerText = 'Veja Mais';
+            } else {
+                // Se estiver fechado, calcula o tamanho real do texto e abre com animação
+                conteudo.style.maxHeight = conteudo.scrollHeight + 'px';
+                conteudo.style.marginTop = '15px';
+                botao.innerText = 'Veja Menos';
+            }
+        }
+    </script>
+</body>
+</html>

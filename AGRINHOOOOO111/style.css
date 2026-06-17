@@ -1,0 +1,179 @@
+/* ==========================================================================
+   ARQUIVO: style.css
+   TEMA: Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente
+   CONCURSO AGRINHO 2026 - CATEGORIA: PROGRAMAÇÃO
+   ========================================================================== */
+
+/* Definição das variáveis de cores e transições (Design System) */
+:root {
+    --verde-principal: #1b4d3e;   /* Verde floresta escuro para cabeçalhos */
+    --verde-destaque: #2e7d32;    /* Verde folha para elementos de foco e hover */
+    --terra: #8d6e63;             /* Tom marrom terra para detalhes secundários */
+    --fundo: #f4f7f4;             /* Cinza esverdeado bem claro para o fundo do site */
+    --texto: #2c3e50;             /* Azul escuro acinzentado para leitura confortável */
+    --branco: #ffffff;            /* Branco puro para os cards e blocos */
+    --transicao: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Reset básico para garantir consistência em todos os navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Configurações estruturais do corpo da página */
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* Estilização do Topo / Header do site */
+header {
+    background: linear-gradient(135deg, var(--verde-principal) 0%, #0d2b22 100%);
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 750px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* Container principal para alinhar os conteúdos */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Título das seções internas */
+.titulo-secao {
+    text-align: center;
+    color: var(--verde-principal);
+    margin-bottom: 35px;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+/* Grid responsivo para organizar os cartões de frases */
+.grid-frases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Estilização interna de cada Card de Frase */
+.card-frase {
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    border-top: 5px solid var(--verde-destaque);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: var(--transicao);
+}
+
+/* Efeito visual ao passar o mouse sobre o card */
+.card-frase:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card-frase h3 {
+    color: var(--verde-principal);
+    margin-bottom: 12px;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.frase-principal {
+    font-style: italic;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 15px;
+    border-left: 3px solid var(--terra);
+    padding-left: 10px;
+}
+
+/* Configuração do contêiner do texto oculto (Animação do Veja Mais) */
+.conteudo-oculto {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out, margin-top 0.4s ease;
+    color: var(--texto);
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+/* Estilização do Botão "Veja Mais" */
+.btn-veja-mais {
+    background-color: var(--verde-principal);
+    color: var(--branco);
+    border: none;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    align-self: flex-start;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: var(--transicao);
+}
+
+/* Efeito de hover no botão */
+.btn-veja-mais:hover {
+    background-color: var(--verde-destaque);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilização do Rodapé */
+footer {
+    background-color: #0d2b22;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 80px;
+    font-size: 0.85rem;
+    border-top: 3px solid var(--terra);
+}
+
+/* Regras de responsividade para telas menores (Celulares) */
+@media (max-width: 768px) {
+    header {
+        padding: 40px 15px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    header p {
+        font-size: 1rem;
+    }
+    
+    .titulo-secao {
+        font-size: 1.5rem;
+        margin-bottom: 25px;
+    }
+    
+    .card-frase {
+        padding: 20px;
+    }
+}
